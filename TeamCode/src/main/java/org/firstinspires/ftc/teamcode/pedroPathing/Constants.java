@@ -45,8 +45,8 @@ public class Constants {
             .strafeEncoderDirection(Encoder.FORWARD) // placeholder direction: push robot left, if y goes DOWN in the Localization Test, change to Encoder.REVERSE
             .forwardTicksToInches(Math.PI * (50.8 / 25.4) / 8192.0) // inches per tick = wheel circumference (pi x 2 in) / 8192 ticks per rev (REV Through Bore)
             .strafeTicksToInches(Math.PI * (50.8 / 25.4) / 8192.0) // same math for the sideways wheel
-            .forwardY(0.0) // placeholder: how many inches the FORWARD wheel sits LEFT (+) or RIGHT (-) of the robot's center. Measure it.
-            .strafeX(0.0) // placeholder: how many inches the SIDEWAYS wheel sits in FRONT (+) or BEHIND (-) the robot's center. Measure it.
+            .forwardPodY(0.0) // placeholder: how many inches the FORWARD wheel sits LEFT (+) or RIGHT (-) of the robot's center. Measure it.
+            .strafePodX(0.0) // placeholder: how many inches the SIDEWAYS wheel sits in FRONT (+) or BEHIND (-) the robot's center. Measure it.
             .IMU_HardwareMapName("imu") // the Control Hub's built-in IMU. In the Robot Configuration it must be on I2C port 0, named "imu"
             .IMU_Orientation(new RevHubOrientationOnRobot(
                     RevHubOrientationOnRobot.LogoFacingDirection.UP, // same as your other files: REV logo face up
